@@ -6,7 +6,7 @@
 
 ## Crédits
 
-Le détecteur de parties faciales repose sur le projet [yolo-face-parts-detector](https://github.com/cporras/yolo-face-parts-detector) d'**Ignacio Hernández Montilla** (2023).
+Le détecteur de parties faciales repose sur le projet [yolo-face-parts-detector](https://github.com/ignaciohrdz/yolo-face-parts-detector) d'**Ignacio Hernández Montilla** (2023).
 
 Il entraîne YOLOv8 pour détecter séparément les yeux, le nez, la bouche et les sourcils — sans landmarks classiques qui plantent dès qu'une partie du visage est ocultée ou trop proche de la caméra.
 

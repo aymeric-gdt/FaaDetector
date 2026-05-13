@@ -1,0 +1,17 @@
+description: Ultralytics YOLOv8n model trained on /work_dir/datasets/face-datasets/Face-Parts-Dataset/split/data.yaml
+author: Ultralytics
+date: '2026-05-13T14:28:34.834123'
+version: 8.2.27
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: detect
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: eye
+  1: nose
+  2: mouth
+  3: eyebrow

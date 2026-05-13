@@ -1,0 +1,4 @@
+yolo-face-parts-detector/.idea
+yolo-face-parts-detector/runs/
+yolo-face-parts-detector/weights/
+yolo-face-parts-detector/__pycache__/
